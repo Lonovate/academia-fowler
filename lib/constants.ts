@@ -13,10 +13,10 @@ export const copy = {
   en: {
     nav: ['About', 'Academics', 'Student Life', 'Admissions'],
     request: 'Request information',
-    eyebrow: 'A learning community for ages 8\u201318',
+    eyebrow: 'A learning community for ages 6\u201321',
     heroTitle: 'Known. Valued. Empowered to grow.',
     heroBody:
-      'Discover an educational community where learning, character, respect, and individual growth work together to help every student build a brighter future.',
+      'At Academia Fowlie, we believe every student deserves to be seen, heard, and supported. Through small learning environments, personalized attention, and Christ-centered values, we nurture academic excellence, character, and individual growth—empowering every student to reach their full potential and make a positive difference in the world.',
     explore: 'Explore our academy',
     trustTitle: 'A school experience built around every student.',
     trustBody:
@@ -27,7 +27,7 @@ export const copy = {
   es: {
     nav: ['Nosotros', 'Acad\u00e9micos', 'Vida estudiantil', 'Admisiones'],
     request: 'Solicitar informaci\u00f3n',
-    eyebrow: 'Una comunidad educativa para edades de 8 a 18',
+    eyebrow: 'Una comunidad educativa para edades de 6 a 21',
     heroTitle: 'Conocidos. Valorados. Capaces de crecer.',
     heroBody:
       'Descubra una comunidad donde el aprendizaje, el car\u00e1cter, el respeto y el crecimiento individual se unen para ayudar a cada estudiante a construir un futuro brillante.',

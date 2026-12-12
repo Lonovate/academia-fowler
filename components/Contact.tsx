@@ -10,11 +10,11 @@ export default function Contact() {
   return (
     <section className="contact section" id="contact">
       <div className="parallax-fade-left">
-        <SectionIntro kicker="Visit & contact" title={lang === 'en' ? 'We\u2019d be happy to welcome you.' : 'Estaremos encantados de recibirle.'} />
-        <p>Official address and visitor information will appear here once confirmed by Fowler Academy.</p>
+        <SectionIntro kicker={lang === 'en' ? 'Visit & contact' : 'Visita y contacto'} title={lang === 'en' ? 'We\u2019d be happy to welcome you.' : 'Estaremos encantados de recibirle.'} />
+        <p>{lang === 'en' ? 'Official address and visitor information will appear here once confirmed by Fowler Academy.' : 'La direcci\u00f3n oficial e informaci\u00f3n para visitantes aparecer\u00e1 aqu\u00ed una vez confirmada por Fowler Academy.'}</p>
         <div className="contact-list">
-          <span><Icon name="pin" />School address to be added</span>
-          <span><Icon name="clock" />Office hours to be confirmed</span>
+          <span><Icon name="pin" />{lang === 'en' ? 'School address to be added' : 'Direcci\u00f3n de la escuela por a\u00f1adir'}</span>
+          <span><Icon name="clock" />{lang === 'en' ? 'Office hours to be confirmed' : 'Horario de oficina por confirmar'}</span>
         </div>
       </div>
       <div className="map-embed parallax-scale">

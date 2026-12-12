@@ -12,13 +12,13 @@ export default function Support() {
   return (
     <section className="support section" id="student-life">
       <div className="support-copy parallax-fade-left">
-        <SectionIntro light kicker="Inclusive education" title={lang === 'en' ? 'Every student deserves to feel understood, supported, and valued.' : 'Cada estudiante merece sentirse comprendido, apoyado y valorado.'} text={lang === 'en' ? 'We welcome conversations with families about each child\u2019s individual needs and the support the academy may be able to provide. Our team listens first, responds thoughtfully, and protects every family\u2019s privacy.' : 'Recibimos con gusto conversaciones con las familias sobre las necesidades individuales de cada estudiante y el apoyo que la academia puede ofrecer.'} />
+        <SectionIntro light kicker={lang === 'en' ? 'Inclusive education' : 'Educaci\u00f3n inclusiva'} title={lang === 'en' ? 'Every Student Deserves to Be Known, Understood, Supported and Valued.' : 'Cada estudiante merece ser conocido, comprendido, apoyado y valorado.'} text={lang === 'en' ? 'At Academia Fowlie, we recognize that every student is unique and that every family has its own story. We welcome open conversations to better understand each child\u2019s individual needs and explore how our personalized learning environment may support their growth. We listen with care, approach every conversation with compassion, and respect each family\u2019s privacy.' : 'En Academia Fowlie, reconocemos que cada estudiante es \u00fanico y que cada familia tiene su propia historia. Damos la bienvenida a conversaciones abiertas para comprender mejor las necesidades individuales de cada ni\u00f1o y explorar c\u00f3mo nuestro entorno de aprendizaje personalizado puede apoyar su crecimiento. Escuchamos con cuidado, abordamos cada conversaci\u00f3n con compasi\u00f3n y respetamos la privacidad de cada familia.'} />
         <ButtonLink href="#inquiry">{lang === 'en' ? 'Talk about your child\u2019s needs' : 'Hablemos de las necesidades de su hijo'}</ButtonLink>
       </div>
       <div className="support-image parallax-scale">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={photos.science} alt="Educator and student exploring a science activity" />
-        <div className="support-badge"><Icon name="heart" /><span><b>Listen first</b>Support with dignity</span></div>
+        <div className="support-badge"><Icon name="heart" /><span><b>{lang === 'en' ? 'Listen first' : 'Escuchar primero'}</b>{lang === 'en' ? 'Support with dignity' : 'Apoyo con dignidad'}</span></div>
       </div>
     </section>
   )

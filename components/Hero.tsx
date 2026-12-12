@@ -6,7 +6,7 @@ import { photos } from '@/lib/constants'
 import ButtonLink from './ButtonLink'
 
 export default function Hero() {
-  const { t } = useLang()
+  const { lang, t } = useLang()
   const heroImgRef = useRef<HTMLImageElement>(null)
 
   const handleScroll = useCallback(() => {
@@ -34,7 +34,7 @@ export default function Hero() {
           <ButtonLink href="#about" secondary>{t.explore}</ButtonLink>
         </div>
       </div>
-      <div className="hero-note"><span>01</span><p><b>Learning with purpose.</b><br />Growing with confidence.</p></div>
+      <div className="hero-note"><span>01</span><p>{lang === 'en' ? <><b>Learning with purpose.</b><br />Growing with confidence.</> : <><b>Aprendizaje con prop\u00f3sito.</b><br />Creciendo con confianza.</>}</p></div>
     </section>
   )
 }

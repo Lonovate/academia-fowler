@@ -15,9 +15,9 @@ export default function Header() {
       <header className="header">
         <a href="#top" className="brand" aria-label="Fowler Academy home">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/logo-icon.jpeg" alt="Academia Fowler" className="sm:hidden rounded-full" style={{ width: 42, height: 42 }} />
+          <img src="/logo-icon.png" alt="Academia Fowler" className="sm:hidden" style={{ width: 42, height: 42 }} />
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/logo-full.jpeg" alt="Academia Fowler" className="hidden sm:block" style={{ height: 45 }} />
+          <img src="/logo-full.png" alt="Academia Fowler" className="hidden sm:block" style={{ height: 45 }} />
         </a>
         <nav className={menuOpen ? 'nav open' : 'nav'} aria-label="Main navigation">
           {t.nav.map((item, index) => (
