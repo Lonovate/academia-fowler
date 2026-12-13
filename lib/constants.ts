@@ -16,7 +16,7 @@ export const copy = {
     eyebrow: 'A learning community for ages 6\u201321',
     heroTitle: 'Known. Valued. Empowered to grow.',
     heroBody:
-      'At Academia Fowlie, we believe every student deserves to be seen, heard, and supported. Through small learning environments, personalized attention, and Christ-centered values, we nurture academic excellence, character, and individual growth—empowering every student to reach their full potential and make a positive difference in the world.',
+      'At Academia Fowler, we believe every student deserves to be seen, heard, and supported. Through small learning environments, personalized attention, and Christ-centered values, we nurture academic excellence, character, and individual growth—empowering every student to reach their full potential and make a positive difference in the world.',
     explore: 'Explore our academy',
     trustTitle: 'A school experience built around every student.',
     trustBody:

@@ -57,7 +57,7 @@ export default function Gallery() {
   return (
     <section className="gallery section">
       <div className="parallax-fade">
-        <SectionIntro kicker={lang === 'en' ? 'No Bullying Zone' : 'Zona libre de acoso'} title={lang === 'en' ? 'A Non-Judgment Area. A Safe Place to Grow.' : 'Un área sin juicios. Un lugar seguro para crecer.'} text={lang === 'en' ? 'At Academia Fowlie, we stand firmly against bullying. Every student deserves a safe, respectful environment where they can learn and grow without fear.' : 'En Academia Fowlie, nos oponemos firmemente al acoso. Cada estudiante merece un ambiente seguro y respetuoso donde pueda aprender y crecer sin miedo.'} />
+        <SectionIntro kicker={lang === 'en' ? 'No Bullying Zone' : 'Zona libre de acoso'} title={lang === 'en' ? 'A Non-Judgment Area. A Safe Place to Grow.' : 'Un área sin juicios. Un lugar seguro para crecer.'} text={lang === 'en' ? 'At Academia Fowler, we stand firmly against bullying. Every student deserves a safe, respectful environment where they can learn and grow without fear.' : 'En Academia Fowler, nos oponemos firmemente al acoso. Cada estudiante merece un ambiente seguro y respetuoso donde pueda aprender y crecer sin miedo.'} />
       </div>
       <div className="values-grid parallax-stagger" ref={gridRef}>
         {items.map((item, i) => (

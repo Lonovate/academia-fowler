@@ -11,10 +11,12 @@ export default function Contact() {
     <section className="contact section" id="contact">
       <div className="parallax-fade-left">
         <SectionIntro kicker={lang === 'en' ? 'Visit & contact' : 'Visita y contacto'} title={lang === 'en' ? 'We\u2019d be happy to welcome you.' : 'Estaremos encantados de recibirle.'} />
-        <p>{lang === 'en' ? 'Official address and visitor information will appear here once confirmed by Fowler Academy.' : 'La direcci\u00f3n oficial e informaci\u00f3n para visitantes aparecer\u00e1 aqu\u00ed una vez confirmada por Fowler Academy.'}</p>
+        <p>{lang === 'en' ? 'We would love to hear from you. Reach out by phone, email, or visit us in person.' : 'Nos encantar\u00eda saber de usted. Comun\u00edquese por tel\u00e9fono, correo electr\u00f3nico o vis\u00edtenos en persona.'}</p>
         <div className="contact-list">
-          <span><Icon name="pin" />{lang === 'en' ? 'School address to be added' : 'Direcci\u00f3n de la escuela por a\u00f1adir'}</span>
-          <span><Icon name="clock" />{lang === 'en' ? 'Office hours to be confirmed' : 'Horario de oficina por confirmar'}</span>
+          <span><Icon name="pin" />Bo. Frailes, Sector Los Garc\u00eda, Alejandrino Interior K-1, H-2, Guaynabo, PR 00970</span>
+          <span><Icon name="phone" /><a href="tel:7877891350">(787) 789-1350</a></span>
+          <span><Icon name="mail" /><a href="mailto:academiafowler@gmail.com">academiafowler@gmail.com</a></span>
+          <span><Icon name="clock" />{lang === 'en' ? 'Monday \u2013 Friday, 7:00 AM \u2013 3:00 PM' : 'Lunes \u2013 Viernes, 7:00 AM \u2013 3:00 PM'}</span>
         </div>
       </div>
       <div className="map-embed parallax-scale">
