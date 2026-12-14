@@ -13,8 +13,8 @@ export default function Contact() {
         <SectionIntro kicker={lang === 'en' ? 'Visit & contact' : 'Visita y contacto'} title={lang === 'en' ? 'We\u2019d be happy to welcome you.' : 'Estaremos encantados de recibirle.'} />
         <p>{lang === 'en' ? 'We would love to hear from you. Reach out by phone, email, or visit us in person.' : 'Nos encantar\u00eda saber de usted. Comun\u00edquese por tel\u00e9fono, correo electr\u00f3nico o vis\u00edtenos en persona.'}</p>
         <div className="contact-list">
-          <span><Icon name="pin" />Bo. Frailes, Sector Los Garc\u00eda, Alejandrino Interior K-1, H-2, Guaynabo, PR 00970</span>
-          <span><Icon name="phone" /><a href="tel:7877891350">(787) 789-1350</a></span>
+          <span><Icon name="pin" />Bo. Frailes, Sector Los García, Alejandrino Interior K-1, H-2, Guaynabo, Puerto Rico 00970</span>
+          <span><Icon name="phone" /><a href="tel:7877891350">(787) 789-1350</a> | <a href="tel:7877905664">(787) 790-5664</a></span>
           <span><Icon name="mail" /><a href="mailto:academiafowler@gmail.com">academiafowler@gmail.com</a></span>
           <span><Icon name="clock" />{lang === 'en' ? 'Monday \u2013 Friday, 7:00 AM \u2013 3:00 PM' : 'Lunes \u2013 Viernes, 7:00 AM \u2013 3:00 PM'}</span>
         </div>

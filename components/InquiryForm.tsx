@@ -28,7 +28,7 @@ export default function InquiryForm() {
         <span className="eyebrow"><i />{lang === 'en' ? 'Begin a conversation' : 'Inicie una conversaci\u00f3n'}</span>
         <h2>{lang === 'en' ? 'Let\u2019s talk about your child\u2019s future.' : 'Hablemos sobre el futuro de su hijo.'}</h2>
         <p>{lang === 'en' ? 'Have questions about Fowler Academy, our educational programs, or the enrollment process? Share your information and our team can follow up with you.' : '\u00bfTiene preguntas sobre Fowler Academy, nuestros programas o el proceso de inscripci\u00f3n? Comparta sus datos y nuestro equipo podr\u00e1 comunicarse con usted.'}</p>
-        <div className="contact-mini"><Icon name="phone" /><span><small>{lang === 'en' ? 'Phone' : 'Tel\u00e9fono'}</small><a href="tel:7877891350">(787) 789-1350</a></span></div>
+        <div className="contact-mini"><Icon name="phone" /><span><small>{lang === 'en' ? 'Phone' : 'Tel\u00e9fono'}</small><a href="tel:7877891350">(787) 789-1350</a> | <a href="tel:7877905664">(787) 790-5664</a></span></div>
         <div className="contact-mini"><Icon name="mail" /><span><small>{lang === 'en' ? 'Email' : 'Correo'}</small><a href="mailto:academiafowler@gmail.com">academiafowler@gmail.com</a></span></div>
       </div>
       <form onSubmit={submitForm} noValidate className="parallax-fade-right">
